@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<script>
+  const navLinks = document.querySelectorAll('.nav-link');
+  const navCollapse = document.querySelector('.navbar-collapse');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      if (navCollapse.classList.contains('show')) {
+        new bootstrap.Collapse(navCollapse).hide();
+      }
+    });
+  });
+</script>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top"
+     style="background: linear-gradient(135deg,#0f2027,#2c5364);">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" style="color:#00dbde;" href="#">My Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item ">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about-me">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#project">Project</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#skill">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#kontak">Contacts</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container">
+
+    <header>
+        <h1>Fhaiz Rahmady Zaky</h1>
+        <p>Computer Science Student</p>
+    </header>
+
+    <section class="card" id="about-me">
+        <h2>About Me</h2>
+        <p>
+            Saya merupakan lulusan IPA di SMA Negeri 2 Kendari, Hanya bermodalkan nyali saya mengambil program studi ilmu komputer. sekarang saya adalah seorang mahasiswa yang sedang belajar web development.
+            Terdengar aneh memang, python bukannya ular ya? php bukannya berarti pemberi harapan palsu ya?
+            Untuk saat ini saya berusaha fokus mempelajari HTML, CSS, Python, Laravel, dan MySQL
+            untuk mengembangkan kemampuan di bidang teknologi.
+        </p>
+    </section>
+
+    <section class="card" id="project">
+    <h2>Projects</h2>
+
+    <div class="project-item">
+        <h4>Website Manajemen Produk (Laravel)</h4>
+        <p>
+            Website berbasis Laravel untuk mengelola data produk seperti
+            tambah, ubah, hapus, dan melihat daftar produk menggunakan database MySQL.
+        </p>
+    </div>
+
+    <div class="project-item">
+        <h4>Database Pertandingan Mobile Legend</h4>
+        <p>
+            Sistem database menggunakan MySQL untuk menyimpan data pertandingan
+            Mobile Legend seperti hero, hasil pertandingan, kill, death, dan assist.
+        </p>
+    </div>
+
+    <div class="project-item">
+        <h4>Website Portofolio Pribadi</h4>
+        <p>
+            Website portofolio sederhana menggunakan HTML, CSS, dan Bootstrap
+            untuk menampilkan informasi diri, skill, project, dan kontak secara responsif.
+        </p>
+    </div>
+
+</section>
+
+    <section class="card" id="skill">
+        <h2 >Skills (On Progress)</h2>
+        <div class="skills">
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>C++</span>
+            <span>MySQL</span>
+            <span>Laragon</span>
+            <span>Laravel</span>
+        </div>
+    </section>
+
+    <section class="card" id="kontak">
+    <h2 class="text-center mb-4">Contact Me</h2>
+
+    <form class="contact-form">
+        <div class="mb-3 text-start">
+            <label class="form-label">Nama</label>
+            <input type="text" class="form-control" placeholder="Masukkan nama" required>
+        </div>
+
+        <div class="mb-3 text-start">
+            <label class="form-label">Email address</label>
+            <input type="email" class="form-control" placeholder="@gmail.com" required>
+        </div>
+
+        <div class="mb-3 text-start">
+            <label class="form-label">Pesan</label>
+            <textarea class="form-control" rows="4" placeholder="Tulis pesan" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Kirim</button>
+    </form>
+</section>
+    <footer>
+        <p>© 2026 Fhaiz Rahmady Z | Portfolio</p>
+    </footer>
+
+</div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
